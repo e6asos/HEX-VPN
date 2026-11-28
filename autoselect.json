@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ HEX | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "HEX VPN • 25 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "HEX VPN • 26 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -101,11 +101,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "151.236.114.141",
-              "port": 6443,
+              "address": "177.3.213.177",
+              "port": 8444,
               "users": [
                 {
-                  "id": "0d4807a7-260b-4d66-a71e-5e793c46c66e",
+                  "id": "43add026-128a-47d3-a403-b3875b4638db",
                   "encryption": "none"
                 }
               ]
@@ -113,16 +113,51 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
           "security": "reality",
+          "grpcSettings": {
+            "serviceName": "grpc"
+          },
           "realitySettings": {
-            "serverName": "max.ru",
+            "serverName": "yastatic.net",
             "fingerprint": "firefox",
-            "publicKey": "pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8",
-            "shortId": "f3e8b2b1"
+            "publicKey": "1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q",
+            "shortId": "bcefc042d39188e0"
           }
         },
-        "tag": "hex-node-003 | 🇷🇺 Россия 03"
+        "tag": "hex-node-004 | 🇩🇪 Германия 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "85.208.69.43",
+              "port": 33055,
+              "users": [
+                {
+                  "id": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "auto"
+          },
+          "realitySettings": {
+            "serverName": "yandex.ru",
+            "fingerprint": "firefox",
+            "publicKey": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
+            "shortId": "77"
+          }
+        },
+        "tag": "hex-node-005 | 🇨🇭 Швейцария 01"
       },
       {
         "protocol": "vless",
@@ -594,7 +629,7 @@
             "shortId": "c39cc7310a"
           }
         },
-        "tag": "hex-node-098 | 🇬🇧 Великобритания 06"
+        "tag": "hex-node-101 | 🇬🇧 Великобритания 06"
       },
       {
         "protocol": "vmess",
@@ -621,7 +656,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-058 | 🇸🇪 Швеция 01"
+        "tag": "hex-node-059 | 🇸🇪 Швеция 01"
       },
       {
         "protocol": "vmess",
@@ -648,7 +683,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-065 | 🇫🇷 Франция 11"
+        "tag": "hex-node-066 | 🇫🇷 Франция 11"
       },
       {
         "protocol": "vmess",
@@ -675,7 +710,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-090 | 🇳🇱 Нидерланды 45"
+        "tag": "hex-node-092 | 🇳🇱 Нидерланды 45"
       },
       {
         "protocol": "vmess",
@@ -702,7 +737,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-093 | 🇩🇪 Германия 05"
+        "tag": "hex-node-095 | 🇩🇪 Германия 05"
       },
       {
         "protocol": "vmess",
@@ -729,7 +764,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-099 | 🇫🇷 Франция 20"
+        "tag": "hex-node-102 | 🇫🇷 Франция 20"
       },
       {
         "protocol": "vmess",
@@ -756,7 +791,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-103 | 🇬🇧 Великобритания 03"
+        "tag": "hex-node-106 | 🇬🇧 Великобритания 03"
       },
       {
         "tag": "direct",
