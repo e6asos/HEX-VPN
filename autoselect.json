@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ HEX | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "HEX VPN • 28 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "HEX VPN • 30 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -72,11 +72,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "95.167.57.139",
-              "port": 8443,
+              "address": "176.109.103.238",
+              "port": 443,
               "users": [
                 {
-                  "id": "11dc0bb7-c8ef-4033-9924-81524723866f",
+                  "id": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -88,10 +88,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "passport.yandex.ru",
+            "serverName": "rumos.yandex-api.com",
             "fingerprint": "firefox",
-            "publicKey": "MviR51bIrtPRyzCJ3DGQCpKBXBFJN7RHQF2UxhTBV1A",
-            "shortId": "cb324d1ae051ec2a"
+            "publicKey": "gQYbz6BaTE05ZD6sk_0lHZGsk2cXzt1cKdjVWZM_C2g",
+            "shortId": "badfead2ae4dca2e"
           }
         },
         "tag": "hex-node-002 | 🇷🇺 Россия 02"
@@ -101,11 +101,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.171.139.172",
-              "port": 443,
+              "address": "165.231.157.162",
+              "port": 8443,
               "users": [
                 {
-                  "id": "42d9e647-3176-4753-9a03-c114c54650bc",
+                  "id": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -115,12 +115,10 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "naiti.stroimvmeste.icu",
-            "fingerprint": "firefox",
-            "publicKey": "he69aiGpjMvuSvrd2U-zHYe-g5GJz3dgMfbiEXb-9RI",
-            "shortId": "d8bebe86e31c66d7"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "usr-6b09ce88-api-v3.alcors.net",
+            "fingerprint": "firefox"
           }
         },
         "tag": "hex-node-003 | 🇷🇺 Россия 03"
@@ -154,7 +152,71 @@
             "shortId": "bcefc042d39188e0"
           }
         },
-        "tag": "hex-node-004 | 🇩🇪 Германия 01"
+        "tag": "hex-node-005 | 🇩🇪 Германия 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "66.90.91.123",
+              "port": 443,
+              "users": [
+                {
+                  "id": "0aa3baaa-94ef-449a-8752-c1d40917f851",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/uk",
+            "mode": "auto"
+          },
+          "tlsSettings": {
+            "serverName": "0aa3baaa.ferrin.uk",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "hex-node-006 | 🇷🇺 Россия 04"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "windflower.elvano.website",
+              "port": 443,
+              "users": [
+                {
+                  "id": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/api/de3/preview/",
+            "mode": "packet-up",
+            "host": "paperbirch.merlano.monster"
+          },
+          "tlsSettings": {
+            "serverName": "paperbirch.merlano.monster",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          }
+        },
+        "tag": "hex-node-008 | Сервер 09"
       },
       {
         "protocol": "vless",
@@ -183,53 +245,18 @@
             "shortId": "ef1d3554c652a436"
           }
         },
-        "tag": "hex-node-006 | 🇳🇱 The Нидерланды 01"
+        "tag": "hex-node-009 | 🇳🇱 The Нидерланды 02"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "bookend.filnex.baby",
+              "address": "8a2e72t.nl11.h1clayd.click",
               "port": 443,
               "users": [
                 {
-                  "id": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/api/de1/stream",
-            "headers": {
-              "Host": "bookend.filnex.baby"
-            }
-          },
-          "tlsSettings": {
-            "serverName": "ferncrest.gerqix.online",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "hex-node-008 | Сервер 09"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.51.11.65",
-              "port": 443,
-              "users": [
-                {
-                  "id": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
+                  "id": "4201786b-d99b-4147-a5f0-20d47acddb81",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -241,45 +268,216 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "absolute-disaster.org",
-            "fingerprint": "edge",
-            "publicKey": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-            "shortId": ""
+            "serverName": "8a2e72t.nl11.h1clayd.click",
+            "fingerprint": "firefox",
+            "publicKey": "VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA",
+            "shortId": "8d0d0679f42ffd98"
           }
         },
-        "tag": "hex-node-009 | 🇷🇺 Россия 04"
+        "tag": "hex-node-010 | Сервер 11"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "fc82dfx.nl8.h1clayd.click",
+              "address": "167.17.69.171",
               "port": 443,
               "users": [
                 {
-                  "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-                  "encryption": "none"
+                  "id": "00144519-7e0d-476b-8d28-435576af9262",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "tcp",
           "security": "reality",
-          "xhttpSettings": {
-            "path": "/0616f2d729aa",
-            "mode": "auto"
-          },
           "realitySettings": {
-            "serverName": "fc82dfx.nl8.h1clayd.click",
-            "fingerprint": "ios",
-            "publicKey": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-            "shortId": "7b2b1a14a6e0630d"
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk",
+            "shortId": "0990d22f"
           }
         },
-        "tag": "hex-node-010 | Сервер 11"
+        "tag": "hex-node-011 | 🇺🇸 США 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "195.123.240.65",
+              "port": 443,
+              "users": [
+                {
+                  "id": "ce18d0eb-5c71-41f9-96e5-1632e22456e4",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "random",
+            "publicKey": "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE",
+            "shortId": "19296c9f1bf9c7b1"
+          }
+        },
+        "tag": "hex-node-012 | 🇺🇸 США 03"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.58.212.76",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "frames.larchstatic.com",
+            "fingerprint": "firefox",
+            "publicKey": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM",
+            "shortId": "8c5d1aac44870976"
+          }
+        },
+        "tag": "hex-node-013 | 🇮🇩 Indonesia 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.86.147.85",
+              "port": 48123,
+              "users": [
+                {
+                  "id": "08fad098-c34a-4c7e-9434-b8360a0a0415",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "passport.yandex.ru",
+            "fingerprint": "firefox",
+            "publicKey": "h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ",
+            "shortId": "cf6a9710478b871b"
+          }
+        },
+        "tag": "hex-node-014 | 🇷🇺 Россия 05"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "138.124.125.193",
+              "port": 10444,
+              "users": [
+                {
+                  "id": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ads.x5.ru",
+            "fingerprint": "firefox",
+            "publicKey": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+            "shortId": "8debcf36f1cc69ff"
+          }
+        },
+        "tag": "hex-node-015 | 🇬🇧 Великобритания 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.171.139.172",
+              "port": 443,
+              "users": [
+                {
+                  "id": "42d9e647-3176-4753-9a03-c114c54650bc",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "naiti.stroimvmeste.icu",
+            "fingerprint": "firefox",
+            "publicKey": "he69aiGpjMvuSvrd2U-zHYe-g5GJz3dgMfbiEXb-9RI",
+            "shortId": "d8bebe86e31c66d7"
+          }
+        },
+        "tag": "hex-node-016 | 🇷🇺 Россия 06"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.28.67.55",
+              "port": 443,
+              "users": [
+                {
+                  "id": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+            "shortId": "d06d78e974491b6e"
+          }
+        },
+        "tag": "hex-node-017 | 🇷🇴 Румыния 01"
       },
       {
         "protocol": "vless",
@@ -308,7 +506,7 @@
             "shortId": "fa3ea655619a3e78"
           }
         },
-        "tag": "hex-node-011 | 🇵🇱 Польша 01"
+        "tag": "hex-node-018 | 🇵🇱 Польша 01"
       },
       {
         "protocol": "vless",
@@ -340,18 +538,18 @@
             "shortId": "39a5886e503ec5ab"
           }
         },
-        "tag": "hex-node-012 | 🇨🇾 Cyprus 01"
+        "tag": "hex-node-019 | 🇨🇾 Cyprus 01"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "pl2r-a.hpdata.click",
-              "port": 443,
+              "address": "83.243.86.215",
+              "port": 8443,
               "users": [
                 {
-                  "id": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
+                  "id": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -363,26 +561,25 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "wargaming.net",
+            "serverName": "durov.sky-vault.top",
             "fingerprint": "firefox",
-            "publicKey": "b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg",
-            "shortId": "b41a7f2ce963d81a"
+            "publicKey": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
+            "shortId": "3cbc3d737fb9c4af"
           }
         },
-        "tag": "hex-node-013 | Сервер 14"
+        "tag": "hex-node-020 | 🇩🇪 Германия 02"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "209.200.246.148",
+              "address": "185.189.195.19",
               "port": 443,
               "users": [
                 {
-                  "id": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none"
                 }
               ]
             }
@@ -390,44 +587,17 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "ktbglppbcjbtwbwidu.fcloudservices.site",
             "fingerprint": "firefox",
-            "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
-            "shortId": "f98843107912e782"
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           }
         },
-        "tag": "hex-node-015 | 🇨🇦 Канада 01"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.28.67.55",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
-            "shortId": "d06d78e974491b6e"
-          }
-        },
-        "tag": "hex-node-016 | 🇷🇴 Румыния 01"
+        "tag": "hex-node-021 | 🇷🇺 Россия 07"
       },
       {
         "protocol": "vless",
@@ -451,73 +621,12 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
+            "fingerprint": "random",
             "publicKey": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
             "shortId": "19253fae84102271"
           }
         },
-        "tag": "hex-node-017 | 🇨🇭 Швейцария 02"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "167.17.69.171",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00144519-7e0d-476b-8d28-435576af9262",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "qq",
-            "publicKey": "ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk",
-            "shortId": "0990d22f"
-          }
-        },
-        "tag": "hex-node-018 | 🇺🇸 США 03"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "147.45.175.81",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/wsru",
-            "headers": {
-              "Host": "xsru2.freeddns.org"
-            }
-          },
-          "tlsSettings": {
-            "serverName": "xsru2.freeddns.org",
-            "fingerprint": "ios"
-          }
-        },
-        "tag": "hex-node-020 | 🇷🇺 Россия 05"
+        "tag": "hex-node-022 | 🇨🇭 Швейцария 01"
       },
       {
         "protocol": "vless",
@@ -546,76 +655,18 @@
             "fingerprint": "firefox"
           }
         },
-        "tag": "hex-node-021 | 🇷🇺 Россия 06"
+        "tag": "hex-node-023 | 🇷🇺 Россия 08"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "138.124.125.193",
-              "port": 10444,
-              "users": [
-                {
-                  "id": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "ads.x5.ru",
-            "fingerprint": "firefox",
-            "publicKey": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-            "shortId": "8debcf36f1cc69ff"
-          }
-        },
-        "tag": "hex-node-022 | 🇬🇧 Великобритания 01"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "31.58.212.76",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "frames.larchstatic.com",
-            "fingerprint": "firefox",
-            "publicKey": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM",
-            "shortId": "8c5d1aac44870976"
-          }
-        },
-        "tag": "hex-node-024 | 🇮🇩 Indonesia 01"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "194.135.23.163",
+              "address": "210.0.244.192",
               "port": 443,
               "users": [
                 {
-                  "id": "2444df7f-4a0c-45bd-9c62-25a7ff8c4dba",
+                  "id": "e94942af-e33f-4b1b-8b36-c1a8518d71c3",
                   "encryption": "none"
                 }
               ]
@@ -623,20 +674,16 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "tcp",
           "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto"
-          },
           "realitySettings": {
-            "serverName": "www.sutd.edu.sg",
+            "serverName": "cloudflare.com",
             "fingerprint": "firefox",
-            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
-            "shortId": "0123456789abcdef"
+            "publicKey": "GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw",
+            "shortId": "d9f3337cac6cfb"
           }
         },
-        "tag": "hex-node-025 | 🇷🇺 Россия 07"
+        "tag": "hex-node-026 | 🇭🇰 Гонконг 01"
       },
       {
         "protocol": "vmess",
@@ -663,7 +710,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-039 | 🇫🇷 Франция 01"
+        "tag": "hex-node-036 | 🇫🇷 Франция 01"
       },
       {
         "protocol": "vmess",
@@ -690,7 +737,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-042 | 🇫🇷 Франция 04"
+        "tag": "hex-node-039 | 🇫🇷 Франция 04"
       },
       {
         "protocol": "vmess",
@@ -717,7 +764,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-051 | 🇫🇷 Франция 08"
+        "tag": "hex-node-048 | 🇫🇷 Франция 08"
       },
       {
         "protocol": "vmess",
@@ -744,7 +791,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-053 | 🇸🇪 Швеция 01"
+        "tag": "hex-node-050 | 🇸🇪 Швеция 01"
       },
       {
         "protocol": "vmess",
@@ -771,7 +818,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-054 | 🇸🇪 Швеция 02"
+        "tag": "hex-node-051 | 🇸🇪 Швеция 02"
       },
       {
         "protocol": "vmess",
@@ -798,7 +845,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-085 | 🇳🇱 Нидерланды 39"
+        "tag": "hex-node-082 | 🇳🇱 Нидерланды 39"
       },
       {
         "protocol": "vmess",
@@ -825,7 +872,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-087 | 🇫🇷 Франция 18"
+        "tag": "hex-node-084 | 🇫🇷 Франция 18"
       },
       {
         "protocol": "vmess",
@@ -852,7 +899,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-107 | 🇩🇪 Германия 05"
+        "tag": "hex-node-105 | 🇩🇪 Германия 05"
       },
       {
         "tag": "direct",
