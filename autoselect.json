@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ HEX | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "HEX VPN • 25 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "HEX VPN • 24 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -38,35 +38,6 @@
       }
     ],
     "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "147.45.98.78",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7e91e1c9-2beb-4df3-a2cf-d903da8e9182",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.gosuslugi.ru",
-            "fingerprint": "firefox",
-            "publicKey": "C8jwxMahtF-BpgtauR6I6dVXCc0X8VM9nbFxDQ3LzF0",
-            "shortId": "b4"
-          }
-        },
-        "tag": "hex-node-001 | 🇷🇺 Россия 01"
-      },
       {
         "protocol": "vless",
         "settings": {
@@ -185,35 +156,6 @@
           }
         },
         "tag": "hex-node-006 | 🇳🇱 The Нидерланды 01"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "94.156.122.124",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "a23ac1b5-6644-4140-901f-bb5b2d509578",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.google.com",
-            "fingerprint": "firefox",
-            "publicKey": "m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I",
-            "shortId": "e9f4f534fd"
-          }
-        },
-        "tag": "hex-node-007 | 🇩🇪 Германия 02"
       },
       {
         "protocol": "vless",
@@ -478,7 +420,7 @@
             "shortId": "c39cc7310a"
           }
         },
-        "tag": "hex-node-090 | 🇬🇧 Великобритания 09"
+        "tag": "hex-node-094 | 🇬🇧 Великобритания 09"
       },
       {
         "protocol": "vmess",
@@ -613,7 +555,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-048 | 🇩🇪 Германия 07"
+        "tag": "hex-node-050 | 🇩🇪 Германия 07"
       },
       {
         "protocol": "vmess",
@@ -640,7 +582,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-069 | 🇫🇷 Франция 12"
+        "tag": "hex-node-071 | 🇫🇷 Франция 12"
       },
       {
         "protocol": "vmess",
@@ -667,7 +609,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-077 | 🇬🇧 Великобритания 04"
+        "tag": "hex-node-081 | 🇬🇧 Великобритания 04"
       },
       {
         "protocol": "vmess",
@@ -694,7 +636,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-089 | 🇫🇷 Франция 22"
+        "tag": "hex-node-093 | 🇫🇷 Франция 22"
       },
       {
         "protocol": "vmess",
@@ -721,7 +663,34 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-096 | 🇫🇷 Франция 25"
+        "tag": "hex-node-100 | 🇫🇷 Франция 25"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "154.47.19.225",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "hex-node-110 | 🇦🇹 Австрия 03"
       },
       {
         "protocol": "vmess",
@@ -748,7 +717,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-109 | 🇳🇱 Нидерланды 62"
+        "tag": "hex-node-113 | 🇳🇱 Нидерланды 62"
       },
       {
         "tag": "direct",
@@ -774,7 +743,7 @@
           "selector": [
             "hex-node-"
           ],
-          "fallbackTag": "hex-node-001 | 🇷🇺 Россия 01",
+          "fallbackTag": "hex-node-003 | Сервер 03",
           "strategy": {
             "type": "leastPing"
           }
