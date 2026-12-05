@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ HEX | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "HEX VPN • 63 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "HEX VPN • 64 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -720,6 +720,35 @@
           }
         },
         "tag": "hex-node-024 | 🇫🇷 Франция 01"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.28.71.247",
+              "port": 443,
+              "users": [
+                {
+                  "id": "12c53e32-e589-47d6-b857-e4132294f767",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+            "shortId": "0dfc23fe80778c00"
+          }
+        },
+        "tag": "hex-node-025 | 🇪🇸 Испания 01"
       },
       {
         "protocol": "vless",
@@ -1774,7 +1803,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-066 | 🇫🇷 Франция 05"
+        "tag": "hex-node-065 | 🇫🇷 Франция 05"
       },
       {
         "protocol": "vmess",
@@ -1801,7 +1830,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-068 | 🇫🇷 Франция 06"
+        "tag": "hex-node-067 | 🇫🇷 Франция 06"
       },
       {
         "protocol": "vmess",
@@ -1828,7 +1857,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "hex-node-074 | 🇳🇱 Нидерланды 09"
+        "tag": "hex-node-073 | 🇳🇱 Нидерланды 09"
       },
       {
         "protocol": "vmess",
