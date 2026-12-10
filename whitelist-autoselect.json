@@ -3,13 +3,13 @@
     "name": "⚪ HEX | АВТО БС",
     "generator": "HEX VPN • upstream Igareck",
     "notes": [
-      "32 proxies (32 VLESS + 0 Hysteria + 0 Trojan)",
+      "48 proxies (48 VLESS + 0 Hysteria + 0 Trojan)",
       "Happ GLOBAL auto-select • leastPing • low-delay fragmentation • 1-minute health probes",
       "Source: igareck/vpn-configs-for-russia • mobile CIDR white-list feed"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-10 13:50 Moscow"
+    "source_datetime": "2026-12-10 16:15 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -427,11 +427,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.178.208.167",
-            "port": 443,
+            "address": "5.101.50.205",
+            "port": 8443,
             "users": [
               {
-                "id": "122153a9-76e6-459e-a41c-415406cd9505",
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
                 "encryption": "none"
               }
             ]
@@ -439,22 +439,22 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/collect/62da59037c30/",
-          "headers": {
-            "Host": "tochkacdn.top"
-          }
+        "xhttpSettings": {
+          "path": "/xh",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "edge-ingest.cyou",
-          "fingerprint": "android"
+          "serverName": "cdn1.proxy.coffee",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -464,11 +464,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.178.208.167",
-            "port": 443,
+            "address": "5.101.50.205",
+            "port": 8443,
             "users": [
               {
-                "id": "122153a9-76e6-459e-a41c-415406cd9505",
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
                 "encryption": "none"
               }
             ]
@@ -476,22 +476,22 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/collect/62da59037c30/",
-          "headers": {
-            "Host": "tochkacdn.top"
-          }
+        "xhttpSettings": {
+          "path": "/xh",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "edge-ingest.cyou",
-          "fingerprint": "edge"
+          "serverName": "cdn1.proxy.coffee",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -501,11 +501,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.178.208.167",
-            "port": 443,
+            "address": "5.101.50.205",
+            "port": 8443,
             "users": [
               {
-                "id": "122153a9-76e6-459e-a41c-415406cd9505",
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
                 "encryption": "none"
               }
             ]
@@ -513,22 +513,22 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/collect/62da59037c30/",
-          "headers": {
-            "Host": "tochkacdn.top"
-          }
+        "xhttpSettings": {
+          "path": "/xh",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "edge-ingest.cyou",
-          "fingerprint": "firefox"
+          "serverName": "cdn1.proxy.coffee",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -538,11 +538,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.178.208.167",
-            "port": 443,
+            "address": "5.101.50.205",
+            "port": 8443,
             "users": [
               {
-                "id": "122153a9-76e6-459e-a41c-415406cd9505",
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
                 "encryption": "none"
               }
             ]
@@ -550,22 +550,22 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/collect/62da59037c30/",
-          "headers": {
-            "Host": "tochkacdn.top"
-          }
+        "xhttpSettings": {
+          "path": "/xh",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "edge-ingest.cyou",
-          "fingerprint": "qq"
+          "serverName": "cdn1.proxy.coffee",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -575,11 +575,390 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.178.208.167",
+            "address": "5.101.50.205",
+            "port": 8443,
+            "users": [
+              {
+                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/xh",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn1.proxy.coffee",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел F",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
             "port": 443,
             "users": [
               {
-                "id": "122153a9-76e6-459e-a41c-415406cd9505",
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "fingerprint": "android",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел G",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел H",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "fingerprint": "edge",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел I",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел J",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "fingerprint": "safari",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел K",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "edge",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел L",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "ios",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел M",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "qq",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел N",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "safari",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел O",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
                 "encryption": "none"
               }
             ]
@@ -594,400 +973,15 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/static/collect/62da59037c30/",
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
           "headers": {
-            "Host": "tochkacdn.top"
+            "Host": "d.nehtar.ru"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "edge-ingest.cyou",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел F",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.228.117.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "city-notes.ru",
-          "fingerprint": "android",
-          "publicKey": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "shortId": "0ce2fa2646efd228"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел G",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.228.117.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "city-notes.ru",
-          "fingerprint": "chrome",
-          "publicKey": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "shortId": "0ce2fa2646efd228"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел H",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.228.117.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "city-notes.ru",
-          "fingerprint": "firefox",
-          "publicKey": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "shortId": "0ce2fa2646efd228"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел I",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.228.117.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "city-notes.ru",
-          "fingerprint": "ios",
-          "publicKey": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "shortId": "0ce2fa2646efd228"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел J",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.228.117.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "city-notes.ru",
-          "fingerprint": "safari",
-          "publicKey": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "shortId": "0ce2fa2646efd228"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел K",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.82",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
-          "host": "h3-98.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-98.meshbeat.online",
-          "fingerprint": "android",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел L",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.82",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
-          "host": "h3-98.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-98.meshbeat.online",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел M",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.82",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
-          "host": "h3-98.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-98.meshbeat.online",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел N",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.82",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
-          "host": "h3-98.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-98.meshbeat.online",
-          "fingerprint": "ios",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел O",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.82",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
-          "host": "h3-98.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-98.meshbeat.online",
-          "fingerprint": "qq",
-          "alpn": [
-            "h3"
-          ]
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -997,11 +991,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "130.49.175.88",
+            "address": "95.129.236.149",
             "port": 443,
             "users": [
               {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
                 "encryption": "none"
               }
             ]
@@ -1009,28 +1003,751 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/d8a5cb14c8e84cdb43343456b629",
-          "host": "h3-100.meshbeat.online",
-          "mode": "packet-up"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "h3-100.meshbeat.online",
-          "fingerprint": "android",
-          "alpn": [
-            "h3"
-          ]
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "⚪ HEX | БС | Узел Q",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел R",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел S",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "firefox",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел T",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 8443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "android",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел U",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 8443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "chrome",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел V",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 8443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "edge",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел W",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 8443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "firefox",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел X",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "31.131.251.39",
+            "port": 8443,
+            "users": [
+              {
+                "id": "688af678-b53f-4759-ac5f-d97b2371527d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "1.1.1.1",
+          "fingerprint": "safari",
+          "publicKey": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "shortId": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел Y",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел Z",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.118.166.235",
+            "port": 8443,
+            "users": [
+              {
+                "id": "6e2fdc72-ba03-457b-89b1-f73f637d2622",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "payment-widget.plus.kinopoisk.ru",
+          "fingerprint": "android",
+          "publicKey": "pStfai6E_4vugzO8eSKbjpcnXBIaTxQSD-GyXteFJ08",
+          "shortId": "ea4750dc9957d19a"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AA",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.118.166.235",
+            "port": 8443,
+            "users": [
+              {
+                "id": "6e2fdc72-ba03-457b-89b1-f73f637d2622",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "payment-widget.plus.kinopoisk.ru",
+          "fingerprint": "chrome",
+          "publicKey": "pStfai6E_4vugzO8eSKbjpcnXBIaTxQSD-GyXteFJ08",
+          "shortId": "ea4750dc9957d19a"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AB",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.118.166.235",
+            "port": 8443,
+            "users": [
+              {
+                "id": "6e2fdc72-ba03-457b-89b1-f73f637d2622",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "payment-widget.plus.kinopoisk.ru",
+          "fingerprint": "firefox",
+          "publicKey": "pStfai6E_4vugzO8eSKbjpcnXBIaTxQSD-GyXteFJ08",
+          "shortId": "ea4750dc9957d19a"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AC",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.118.166.235",
+            "port": 8443,
+            "users": [
+              {
+                "id": "6e2fdc72-ba03-457b-89b1-f73f637d2622",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "payment-widget.plus.kinopoisk.ru",
+          "fingerprint": "qq",
+          "publicKey": "pStfai6E_4vugzO8eSKbjpcnXBIaTxQSD-GyXteFJ08",
+          "shortId": "ea4750dc9957d19a"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AD",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.118.166.235",
+            "port": 8443,
+            "users": [
+              {
+                "id": "6e2fdc72-ba03-457b-89b1-f73f637d2622",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "payment-widget.plus.kinopoisk.ru",
+          "fingerprint": "safari",
+          "publicKey": "pStfai6E_4vugzO8eSKbjpcnXBIaTxQSD-GyXteFJ08",
+          "shortId": "ea4750dc9957d19a"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AE",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.86.48",
+            "port": 8443,
+            "users": [
+              {
+                "id": "1bd99097-9a9c-00aa-a56a-07ba8b4e7a89",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "x5club.ru",
+          "fingerprint": "android",
+          "publicKey": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
+          "shortId": "187eea0acfb7f778"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AF",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.86.48",
+            "port": 8443,
+            "users": [
+              {
+                "id": "1bd99097-9a9c-00aa-a56a-07ba8b4e7a89",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "x5club.ru",
+          "fingerprint": "chrome",
+          "publicKey": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
+          "shortId": "187eea0acfb7f778"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AG",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.86.48",
+            "port": 8443,
+            "users": [
+              {
+                "id": "1bd99097-9a9c-00aa-a56a-07ba8b4e7a89",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "x5club.ru",
+          "fingerprint": "edge",
+          "publicKey": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
+          "shortId": "187eea0acfb7f778"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AH",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.86.48",
+            "port": 8443,
+            "users": [
+              {
+                "id": "1bd99097-9a9c-00aa-a56a-07ba8b4e7a89",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "x5club.ru",
+          "fingerprint": "firefox",
+          "publicKey": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
+          "shortId": "187eea0acfb7f778"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AI",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.242.86.48",
+            "port": 8443,
+            "users": [
+              {
+                "id": "1bd99097-9a9c-00aa-a56a-07ba8b4e7a89",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "x5club.ru",
+          "fingerprint": "ios",
+          "publicKey": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
+          "shortId": "187eea0acfb7f778"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AJ",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1068,7 +1785,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел R",
+      "tag": "⚪ HEX | БС | Узел AK",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1106,12 +1823,12 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел S",
+      "tag": "⚪ HEX | БС | Узел AL",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "130.49.175.88",
+            "address": "130.49.175.82",
             "port": 443,
             "users": [
               {
@@ -1129,292 +1846,31 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/d8a5cb14c8e84cdb43343456b629",
-          "host": "h3-100.meshbeat.online",
+          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
+          "host": "h3-98.meshbeat.online",
           "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "h3-100.meshbeat.online",
-          "fingerprint": "ios",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел T",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.49.175.88",
-            "port": 443,
-            "users": [
-              {
-                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/d8a5cb14c8e84cdb43343456b629",
-          "host": "h3-100.meshbeat.online",
-          "mode": "packet-up"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "h3-100.meshbeat.online",
-          "fingerprint": "safari",
-          "alpn": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел U",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел V",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел W",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел X",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел Y",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел Z",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "46.243.205.32",
-            "port": 443,
-            "users": [
-              {
-                "id": "ae587558-e8d0-45da-bcd4-608b077955ea",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/cart/sync/cjXHtJS716lM",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dvorkam.online",
+          "serverName": "h3-98.meshbeat.online",
           "fingerprint": "android",
           "alpn": [
-            "http/1.1"
+            "h3"
           ]
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AA",
+      "tag": "⚪ HEX | БС | Узел AM",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "46.243.205.32",
+            "address": "130.49.175.82",
             "port": 443,
             "users": [
               {
-                "id": "ae587558-e8d0-45da-bcd4-608b077955ea",
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
                 "encryption": "none"
               }
             ]
@@ -1422,37 +1878,37 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/cart/sync/cjXHtJS716lM",
-          "headers": {}
+        "xhttpSettings": {
+          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
+          "host": "h3-98.meshbeat.online",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "dvorkam.online",
+          "serverName": "h3-98.meshbeat.online",
           "fingerprint": "chrome",
           "alpn": [
-            "http/1.1"
+            "h3"
           ]
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AB",
+      "tag": "⚪ HEX | БС | Узел AN",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "46.243.205.32",
+            "address": "130.49.175.82",
             "port": 443,
             "users": [
               {
-                "id": "ae587558-e8d0-45da-bcd4-608b077955ea",
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
                 "encryption": "none"
               }
             ]
@@ -1460,37 +1916,75 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/cart/sync/cjXHtJS716lM",
-          "headers": {}
+        "xhttpSettings": {
+          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
+          "host": "h3-98.meshbeat.online",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "dvorkam.online",
+          "serverName": "h3-98.meshbeat.online",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AO",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.82",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
+          "host": "h3-98.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-98.meshbeat.online",
           "fingerprint": "ios",
           "alpn": [
-            "http/1.1"
+            "h3"
           ]
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AC",
+      "tag": "⚪ HEX | БС | Узел AP",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "46.243.205.32",
+            "address": "130.49.175.82",
             "port": 443,
             "users": [
               {
-                "id": "ae587558-e8d0-45da-bcd4-608b077955ea",
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
                 "encryption": "none"
               }
             ]
@@ -1498,37 +1992,37 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/cart/sync/cjXHtJS716lM",
-          "headers": {}
+        "xhttpSettings": {
+          "path": "/b525f03ce30e8d3dd9cc0da38cbd",
+          "host": "h3-98.meshbeat.online",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "dvorkam.online",
+          "serverName": "h3-98.meshbeat.online",
           "fingerprint": "qq",
           "alpn": [
-            "http/1.1"
+            "h3"
           ]
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AD",
+      "tag": "⚪ HEX | БС | Узел AQ",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "46.243.205.32",
+            "address": "130.49.175.88",
             "port": 443,
             "users": [
               {
-                "id": "ae587558-e8d0-45da-bcd4-608b077955ea",
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
                 "encryption": "none"
               }
             ]
@@ -1536,28 +2030,141 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/cart/sync/cjXHtJS716lM",
-          "headers": {}
+        "xhttpSettings": {
+          "path": "/d8a5cb14c8e84cdb43343456b629",
+          "host": "h3-100.meshbeat.online",
+          "mode": "packet-up"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "dvorkam.online",
-          "fingerprint": "safari",
+          "serverName": "h3-100.meshbeat.online",
+          "fingerprint": "android",
           "alpn": [
-            "http/1.1"
+            "h3"
           ]
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AE",
+      "tag": "⚪ HEX | БС | Узел AR",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.88",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/d8a5cb14c8e84cdb43343456b629",
+          "host": "h3-100.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-100.meshbeat.online",
+          "fingerprint": "ios",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AS",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.88",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/d8a5cb14c8e84cdb43343456b629",
+          "host": "h3-100.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-100.meshbeat.online",
+          "fingerprint": "safari",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AT",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.49.175.87",
+            "port": 443,
+            "users": [
+              {
+                "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/91c5e830c02dd1026873fc3206b5",
+          "host": "h3-99.meshbeat.online",
+          "mode": "packet-up"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "h3-99.meshbeat.online",
+          "alpn": [
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AU",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1594,7 +2201,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AF",
+      "tag": "⚪ HEX | БС | Узел AV",
       "protocol": "vless",
       "settings": {
         "vnext": [
