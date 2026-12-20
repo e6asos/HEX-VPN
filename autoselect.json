@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ HEX | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "HEX VPN • 57 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "HEX VPN • 55 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -386,35 +386,6 @@
           }
         },
         "tag": "hex-node-013 | 🇭🇰 Гонконг 02"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "8.210.92.38",
-              "port": 443,
-              "users": [
-                {
-                  "id": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ebay.com",
-            "fingerprint": "firefox",
-            "publicKey": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
-            "shortId": "d78318845237d9a9"
-          }
-        },
-        "tag": "hex-node-014 | 🇭🇰 Гонконг 03"
       },
       {
         "protocol": "vless",
@@ -851,6 +822,38 @@
         "settings": {
           "vnext": [
             {
+              "address": "188.114.99.137",
+              "port": 443,
+              "users": [
+                {
+                  "id": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/l33tLhx0SFASG4l9FERJ1g",
+            "headers": {
+              "Host": "abibas.nl.eu.org"
+            }
+          },
+          "tlsSettings": {
+            "serverName": "abibas.nl.eu.org",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "hex-node-031 | 🇺🇸 США 07"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "104.21.84.217",
               "port": 443,
               "users": [
@@ -1182,34 +1185,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "95.81.123.150",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "make-academy.ru",
-            "fingerprint": "firefox",
-            "publicKey": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-            "shortId": "11fabcaec9235f38"
-          }
-        },
-        "tag": "hex-node-044 | 🇷🇺 Россия 02"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "195.123.226.21",
               "port": 443,
               "users": [
@@ -1262,35 +1237,6 @@
           }
         },
         "tag": "hex-node-046 | 🇺🇸 США 09"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "tw4.mtf.llc",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cht.com.tw",
-            "fingerprint": "firefox",
-            "publicKey": "bpJtQPN7e5Umx2n5syvDiZNsS6ZFP51fI-jYV60OnWU",
-            "shortId": "77a925f36d18c642"
-          }
-        },
-        "tag": "hex-node-047 | Сервер 52"
       },
       {
         "protocol": "vless",
