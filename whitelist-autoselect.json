@@ -3,13 +3,13 @@
     "name": "⚪ HEX | АВТО БС",
     "generator": "HEX VPN • upstream Igareck",
     "notes": [
-      "42 proxies (42 VLESS + 0 Hysteria + 0 Trojan)",
+      "31 proxies (31 VLESS + 0 Hysteria + 0 Trojan)",
       "Happ GLOBAL auto-select • leastPing • low-delay fragmentation • 1-minute health probes",
       "Source: igareck/vpn-configs-for-russia • mobile CIDR white-list feed"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-23 01:10 Moscow"
+    "source_datetime": "2026-12-23 08:40 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -70,6 +70,7 @@
           "domain:local",
           "domain:lan",
           "regexp:^[^.]+$",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -127,6 +128,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -148,6 +150,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -169,6 +172,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -190,6 +194,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -211,6 +216,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -232,6 +238,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -253,6 +260,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -274,6 +282,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -295,6 +304,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -316,6 +326,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -337,6 +348,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -358,6 +370,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:w1.marrowby.pics",
           "full:renderer-bridge-1-707.mirra.now"
         ],
         "skipFallback": true,
@@ -440,36 +453,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.115.10",
-            "port": 443,
+            "address": "87.228.92.116",
+            "port": 22981,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/d93a7e7df7f1",
+          "host": "494bbfx.de37.kettlemoor.icu",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.erlenwiese.top",
-          "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "494bbfx.de37.kettlemoor.icu",
+          "fingerprint": "edge",
+          "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
+          "shortId": "3c339eb4b445bd10"
         }
       }
     },
@@ -479,36 +490,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.115.10",
-            "port": 443,
+            "address": "87.228.92.116",
+            "port": 22981,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/d93a7e7df7f1",
+          "host": "494bbfx.de37.kettlemoor.icu",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.erlenwiese.top",
-          "fingerprint": "ios",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "494bbfx.de37.kettlemoor.icu",
+          "fingerprint": "firefox",
+          "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
+          "shortId": "3c339eb4b445bd10"
         }
       }
     },
@@ -518,36 +527,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.115.10",
-            "port": 443,
+            "address": "87.228.92.116",
+            "port": 22981,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/d93a7e7df7f1",
+          "host": "494bbfx.de37.kettlemoor.icu",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.erlenwiese.top",
+          "serverName": "494bbfx.de37.kettlemoor.icu",
           "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
+          "shortId": "3c339eb4b445bd10"
         }
       }
     },
@@ -557,36 +564,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.115.10",
-            "port": 443,
+            "address": "87.228.92.116",
+            "port": 22981,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/d93a7e7df7f1",
+          "host": "494bbfx.de37.kettlemoor.icu",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.erlenwiese.top",
+          "serverName": "494bbfx.de37.kettlemoor.icu",
           "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
+          "shortId": "3c339eb4b445bd10"
         }
       }
     },
@@ -596,36 +601,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.115.10",
-            "port": 443,
+            "address": "87.228.92.116",
+            "port": 22981,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/d93a7e7df7f1",
+          "host": "494bbfx.de37.kettlemoor.icu",
+          "mode": "auto"
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.erlenwiese.top",
+          "serverName": "494bbfx.de37.kettlemoor.icu",
           "fingerprint": "android",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8",
+          "shortId": "3c339eb4b445bd10"
         }
       }
     },
@@ -635,11 +638,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.19",
-            "port": 443,
+            "address": "153.80.254.21",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
                 "encryption": "none"
               }
             ]
@@ -653,13 +656,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
+          "serviceName": "3ed14bc3ade6",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "android"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "chrome",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1"
         }
       }
     },
@@ -669,11 +674,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.19",
-            "port": 443,
+            "address": "153.80.254.21",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
                 "encryption": "none"
               }
             ]
@@ -687,13 +692,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
+          "serviceName": "3ed14bc3ade6",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "chrome"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "edge",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1"
         }
       }
     },
@@ -703,11 +710,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.19",
-            "port": 443,
+            "address": "153.80.254.21",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
                 "encryption": "none"
               }
             ]
@@ -721,13 +728,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
+          "serviceName": "3ed14bc3ade6",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "edge"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "ios",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1"
         }
       }
     },
@@ -737,11 +746,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.19",
-            "port": 443,
+            "address": "w1.marrowby.pics",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
                 "encryption": "none"
               }
             ]
@@ -755,13 +764,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
+          "serviceName": "3ed14bc3ade6",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "firefox"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "chrome",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1",
+          "spiderX": "/"
         }
       }
     },
@@ -771,11 +783,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.19",
-            "port": 443,
+            "address": "w1.marrowby.pics",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
                 "encryption": "none"
               }
             ]
@@ -789,13 +801,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
+          "serviceName": "3ed14bc3ade6",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "ios"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "edge",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1",
+          "spiderX": "/"
         }
       }
     },
@@ -805,36 +820,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.42",
-            "port": 443,
+            "address": "w1.marrowby.pics",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "3ed14bc3ade6",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "riveloire.top",
-          "fingerprint": "edge",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "qq",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1",
+          "spiderX": "/"
         }
       }
     },
@@ -844,36 +857,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.42",
-            "port": 443,
+            "address": "w1.marrowby.pics",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "3ed14bc3ade6",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "riveloire.top",
-          "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "safari",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1",
+          "spiderX": "/"
         }
       }
     },
@@ -883,36 +894,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.42",
-            "port": 443,
+            "address": "153.80.254.21",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "3ed14bc3ade6",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "riveloire.top",
-          "fingerprint": "ios",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "android",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1"
         }
       }
     },
@@ -922,36 +930,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.42",
-            "port": 443,
+            "address": "153.80.254.21",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "3ed14bc3ade6",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "riveloire.top",
+          "serverName": "29d511g.nl22.marrowby.pics",
           "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1"
         }
       }
     },
@@ -961,36 +966,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.42",
-            "port": 443,
+            "address": "w1.marrowby.pics",
+            "port": 50475,
             "users": [
               {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "3ed14bc3ade6",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "riveloire.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "29d511g.nl22.marrowby.pics",
+          "fingerprint": "firefox",
+          "publicKey": "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM",
+          "shortId": "bd4132f278ebe5e1",
+          "spiderX": "/"
         }
       }
     },
@@ -1000,11 +1003,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "renderer-bridge-1-707.mirra.now",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
                 "encryption": "none"
               }
             ]
@@ -1018,15 +1021,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "VideoRenderer",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "renderer-bridge-1-707.mirra.now",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1036,11 +1040,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "renderer-bridge-1-707.mirra.now",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
                 "encryption": "none"
               }
             ]
@@ -1054,15 +1058,13 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "VideoRenderer",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "firefox",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "renderer-bridge-1-707.mirra.now",
+          "fingerprint": "android"
         }
       }
     },
@@ -1072,11 +1074,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "renderer-bridge-1-707.mirra.now",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
                 "encryption": "none"
               }
             ]
@@ -1090,15 +1092,13 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "VideoRenderer",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "renderer-bridge-1-707.mirra.now",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -1108,11 +1108,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "renderer-bridge-1-707.mirra.now",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
                 "encryption": "none"
               }
             ]
@@ -1126,15 +1126,13 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "VideoRenderer",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "android",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "renderer-bridge-1-707.mirra.now",
+          "fingerprint": "ios"
         }
       }
     },
@@ -1144,11 +1142,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "renderer-bridge-1-707.mirra.now",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
                 "encryption": "none"
               }
             ]
@@ -1162,15 +1160,13 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "VideoRenderer",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "ios",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "renderer-bridge-1-707.mirra.now",
+          "fingerprint": "qq"
         }
       }
     },
@@ -1204,7 +1200,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         }
       }
     },
@@ -1238,7 +1234,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "firefox"
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1359,34 +1358,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "renderer-bridge-1-707.mirra.now",
+            "address": "194.226.1.244",
             "port": 443,
             "users": [
               {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
+                "id": "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru06.importekb.ru",
+          "fingerprint": "chrome",
+          "publicKey": "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
         }
       }
     },
@@ -1396,34 +1396,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "renderer-bridge-1-707.mirra.now",
+            "address": "194.226.1.244",
             "port": 443,
             "users": [
               {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
+                "id": "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru06.importekb.ru",
+          "fingerprint": "edge",
+          "publicKey": "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
         }
       }
     },
@@ -1433,34 +1434,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "renderer-bridge-1-707.mirra.now",
+            "address": "194.226.1.244",
             "port": 443,
             "users": [
               {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
+                "id": "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru06.importekb.ru",
+          "fingerprint": "firefox",
+          "publicKey": "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
         }
       }
     },
@@ -1470,11 +1472,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.26.138.79",
+            "address": "194.226.1.244",
             "port": 443,
             "users": [
               {
-                "id": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+                "id": "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -1496,10 +1498,9 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "assets-twr-3.worlds-aii-agents.com",
-          "fingerprint": "android",
-          "publicKey": "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E",
-          "shortId": "84b8d62df36ecf7a"
+          "serverName": "ru06.importekb.ru",
+          "fingerprint": "ios",
+          "publicKey": "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
         }
       }
     },
@@ -1509,11 +1510,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.26.138.79",
+            "address": "194.226.1.244",
             "port": 443,
             "users": [
               {
-                "id": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+                "id": "3d8af47d-1bf7-4dec-89ee-f6e44b40dc90",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -1535,429 +1536,14 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "assets-twr-3.worlds-aii-agents.com",
-          "fingerprint": "chrome",
-          "publicKey": "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E",
-          "shortId": "84b8d62df36ecf7a"
+          "serverName": "ru06.importekb.ru",
+          "fingerprint": "qq",
+          "publicKey": "xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg"
         }
       }
     },
     {
       "tag": "⚪ HEX | БС | Узел AE",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.26.138.79",
-            "port": 443,
-            "users": [
-              {
-                "id": "2c6a3a26-6971-4011-8f09-3caa3338d775",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "assets-twr-3.worlds-aii-agents.com",
-          "fingerprint": "edge",
-          "publicKey": "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E",
-          "shortId": "84b8d62df36ecf7a"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AF",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.26.138.79",
-            "port": 443,
-            "users": [
-              {
-                "id": "2c6a3a26-6971-4011-8f09-3caa3338d775",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "assets-twr-3.worlds-aii-agents.com",
-          "fingerprint": "firefox",
-          "publicKey": "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E",
-          "shortId": "84b8d62df36ecf7a"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AG",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.26.138.79",
-            "port": 443,
-            "users": [
-              {
-                "id": "2c6a3a26-6971-4011-8f09-3caa3338d775",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "assets-twr-3.worlds-aii-agents.com",
-          "fingerprint": "ios",
-          "publicKey": "HdjNyCnXrZ0Pq5NcYV8x0cQ_U8HnsqwKQpEffTCvQ1E",
-          "shortId": "84b8d62df36ecf7a"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AH",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "renderer-bridge-1-707.mirra.now",
-            "port": 443,
-            "users": [
-              {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AI",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "renderer-bridge-1-707.mirra.now",
-            "port": 443,
-            "users": [
-              {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AJ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "renderer-bridge-1-707.mirra.now",
-            "port": 443,
-            "users": [
-              {
-                "id": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "VideoRenderer",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "renderer-bridge-1-707.mirra.now",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AK",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.24",
-            "port": 443,
-            "users": [
-              {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "chrome",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AL",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.24",
-            "port": 443,
-            "users": [
-              {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "edge",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AM",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.24",
-            "port": 443,
-            "users": [
-              {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "ios",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AN",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.24",
-            "port": 443,
-            "users": [
-              {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "android",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AO",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.24",
-            "port": 443,
-            "users": [
-              {
-                "id": "7b874035-5cb5-4942-9998-5789ff17462e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AP",
       "protocol": "vless",
       "settings": {
         "vnext": [
