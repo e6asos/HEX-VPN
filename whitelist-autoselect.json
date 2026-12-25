@@ -3,13 +3,13 @@
     "name": "⚪ HEX | АВТО БС",
     "generator": "HEX VPN • upstream Igareck",
     "notes": [
-      "87 proxies (86 VLESS + 1 Hysteria + 0 Trojan)",
+      "61 proxies (60 VLESS + 1 Hysteria + 0 Trojan)",
       "Happ GLOBAL auto-select • leastPing • low-delay fragmentation • 1-minute health probes",
       "Source: igareck/vpn-configs-for-russia • mobile CIDR white-list feed"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-25 00:36 Moscow"
+    "source_datetime": "2026-12-25 08:02 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -69,7 +69,8 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$"
+          "regexp:^[^.]+$",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -125,7 +126,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -145,7 +147,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -165,7 +168,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -185,7 +189,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -205,7 +210,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -225,7 +231,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -245,7 +252,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -265,7 +273,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -285,7 +294,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -305,7 +315,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -325,7 +336,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -345,7 +357,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:de4.zipmarine.pro"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -427,11 +440,85 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
+            "address": "66.90.90.11",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел B",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "189.74.118.22",
+            "port": 443,
+            "users": [
+              {
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "r7Kp4mN9tQ2v",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api.visteno.site",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел C",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "189.74.118.22",
+            "port": 443,
+            "users": [
+              {
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none"
               }
             ]
@@ -459,53 +546,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел B",
+      "tag": "⚪ HEX | БС | Узел D",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
+            "address": "189.74.118.22",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел C",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "189.74.118.21",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none"
               }
             ]
@@ -533,53 +583,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел D",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "189.74.118.21",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
       "tag": "⚪ HEX | БС | Узел E",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
+            "address": "189.74.118.22",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none"
               }
             ]
@@ -612,11 +625,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
+            "address": "189.74.118.22",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none"
               }
             ]
@@ -636,7 +649,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "api.visteno.site",
-          "fingerprint": "android",
+          "fingerprint": "safari",
           "alpn": [
             "h2"
           ]
@@ -649,34 +662,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
-            "port": 443,
+            "address": "178.248.232.105",
+            "port": 55443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none"
+                "id": "97fb756a-646a-4442-9120-4ec25961536b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "rutube.ru",
+          "fingerprint": "android",
+          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
+          "shortId": "228c1a2e913d1f05"
         }
       }
     },
@@ -686,34 +701,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
-            "port": 443,
+            "address": "178.248.232.105",
+            "port": 55443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none"
+                "id": "97fb756a-646a-4442-9120-4ec25961536b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "rutube.ru",
           "fingerprint": "edge",
-          "alpn": [
-            "h2"
-          ]
+          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
+          "shortId": "228c1a2e913d1f05"
         }
       }
     },
@@ -723,34 +740,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
-            "port": 443,
+            "address": "178.248.232.105",
+            "port": 55443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none"
+                "id": "97fb756a-646a-4442-9120-4ec25961536b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "rutube.ru",
+          "fingerprint": "ios",
+          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
+          "shortId": "228c1a2e913d1f05"
         }
       }
     },
@@ -760,34 +779,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.118.21",
-            "port": 443,
+            "address": "178.248.232.105",
+            "port": 55443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none"
+                "id": "97fb756a-646a-4442-9120-4ec25961536b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "r7Kp4mN9tQ2v",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "api.visteno.site",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "rutube.ru",
+          "fingerprint": "qq",
+          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
+          "shortId": "228c1a2e913d1f05"
         }
       }
     },
@@ -797,11 +818,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
-            "port": 443,
+            "address": "178.248.232.105",
+            "port": 55443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "97fb756a-646a-4442-9120-4ec25961536b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -823,10 +844,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "chrome",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "rutube.ru",
+          "fingerprint": "safari",
+          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
+          "shortId": "228c1a2e913d1f05"
         }
       }
     },
@@ -836,11 +857,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
+            "address": "de4.zipmarine.pro",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -862,10 +883,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
+          "serverName": "de4.zipmarine.pro",
           "fingerprint": "edge",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU",
+          "shortId": "54583739c8cf4cd8"
         }
       }
     },
@@ -875,11 +896,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
+            "address": "de4.zipmarine.pro",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -901,10 +922,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
+          "serverName": "de4.zipmarine.pro",
           "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "publicKey": "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU",
+          "shortId": "54583739c8cf4cd8"
         }
       }
     },
@@ -914,11 +935,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
+            "address": "de4.zipmarine.pro",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -940,10 +961,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "de4.zipmarine.pro",
+          "fingerprint": "ios",
+          "publicKey": "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU",
+          "shortId": "54583739c8cf4cd8"
         }
       }
     },
@@ -953,11 +974,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
+            "address": "de4.zipmarine.pro",
             "port": 443,
             "users": [
               {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
+                "id": "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -979,10 +1000,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "de4.zipmarine.pro",
+          "fingerprint": "qq",
+          "publicKey": "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU",
+          "shortId": "54583739c8cf4cd8"
         }
       }
     },
@@ -992,11 +1013,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
+            "address": "de4.zipmarine.pro",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "dfb29a1a-6963-40b3-a1da-6bb8cc2e8074",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -1018,10 +1039,10 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "android",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "de4.zipmarine.pro",
+          "fingerprint": "safari",
+          "publicKey": "PvHIiMkHT9Ek6n5OQvB2bme7-czebmun1WzWGISFJSU",
+          "shortId": "54583739c8cf4cd8"
         }
       }
     },
@@ -1031,36 +1052,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
-            "port": 443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1070,36 +1088,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
-            "port": 443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "ios",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "dl.google.com",
+          "fingerprint": "chrome",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1109,36 +1124,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
-            "port": 443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1148,36 +1160,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.117.45",
-            "port": 443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "loirepoint.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+          "serverName": "dl.google.com",
+          "fingerprint": "firefox",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1187,11 +1196,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1205,13 +1214,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
+          "serviceName": "grpc-tunnel",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "chrome"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1221,11 +1232,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1239,13 +1250,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "edge"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "android",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1255,11 +1268,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1273,13 +1286,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "ios"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "firefox",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1289,11 +1304,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1307,13 +1322,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "qq"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "ios",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1323,11 +1340,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1341,13 +1358,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "safari"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1357,11 +1376,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19455,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                 "encryption": "none"
               }
             ]
@@ -1375,13 +1394,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc",
+          "serviceName": "grpc-tunnel",
           "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "android"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "safari",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -1391,11 +1412,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19455,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1403,19 +1424,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "chrome"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1425,11 +1449,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19455,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1437,19 +1461,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "edge"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1459,11 +1486,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19455,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1471,19 +1498,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "firefox"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1493,11 +1523,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19455,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1505,19 +1535,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "safari"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "android"
         }
       }
     },
@@ -1527,11 +1557,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19473,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1539,19 +1569,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "android"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1561,11 +1591,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19473,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1573,19 +1603,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "chrome"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "qq"
         }
       }
     },
@@ -1595,11 +1625,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19473,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1607,19 +1637,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "firefox"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "safari"
         }
       }
     },
@@ -1629,11 +1659,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19473,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1641,19 +1671,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "qq"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1663,11 +1696,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19473,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1675,19 +1708,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "safari"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1697,11 +1733,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1709,21 +1745,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "firefox",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -1733,11 +1767,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1745,21 +1779,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1769,11 +1804,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1781,21 +1816,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "safari",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1805,11 +1841,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1817,21 +1853,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "android",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1841,11 +1878,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -1853,21 +1890,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1877,11 +1915,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.91.162",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -1889,21 +1927,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "ios",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1913,11 +1952,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.91.162",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -1925,21 +1964,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "android",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1949,11 +1989,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.91.162",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -1961,21 +2001,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "chrome",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1985,11 +2026,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "66.90.91.162",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -1997,21 +2038,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2021,36 +2063,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.86",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "vistulamesh.top",
-          "fingerprint": "chrome",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -2060,36 +2097,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.86",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "vistulamesh.top",
-          "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -2099,36 +2131,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.86",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "vistulamesh.top",
-          "fingerprint": "ios",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "ios"
         }
       }
     },
@@ -2138,36 +2165,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.86",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "vistulamesh.top",
-          "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "qq"
         }
       }
     },
@@ -2177,36 +2199,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.86",
+            "address": "66.90.90.11",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "vistulamesh.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "android"
         }
       }
     },
@@ -2216,11 +2233,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19471,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -2228,19 +2245,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "android"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -2250,11 +2267,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19471,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -2262,19 +2279,19 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "edge"
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -2284,11 +2301,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19471,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -2296,18 +2313,18 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
+          "serverName": "2b10f340.ferrin.uk",
           "fingerprint": "ios"
         }
       }
@@ -2318,11 +2335,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19471,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
                 "encryption": "none"
               }
             ]
@@ -2330,18 +2347,18 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
+          "serverName": "2b10f340.ferrin.uk",
           "fingerprint": "qq"
         }
       }
@@ -2352,11 +2369,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 19471,
+            "address": "66.90.91.162",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -2364,19 +2381,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "videostream.dotameridian.com",
-          "fingerprint": "safari"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2410,7 +2430,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "android"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -2420,512 +2440,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.128.131.27",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BE",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.91.162",
-            "port": 443,
-            "users": [
-              {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BF",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.91.162",
-            "port": 443,
-            "users": [
-              {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BG",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.91.162",
-            "port": 443,
-            "users": [
-              {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BH",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "potomacgrid.top",
-          "fingerprint": "chrome",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BI",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "potomacgrid.top",
-          "fingerprint": "edge",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BJ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "potomacgrid.top",
-          "fingerprint": "firefox",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BK",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "potomacgrid.top",
-          "fingerprint": "qq",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BL",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "1c9e7df6-083b-4d16-9c2b-de9c6672b0a7",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "potomacgrid.top",
-          "fingerprint": "safari",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BM",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BN",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BO",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BP",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BQ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BR",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -2955,16 +2474,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел BS",
+      "tag": "⚪ HEX | БС | Узел BE",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "45.128.131.26",
+            "address": "45.128.131.27",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -2994,55 +2513,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел BT",
+      "tag": "⚪ HEX | БС | Узел BF",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "45.128.131.26",
+            "address": "45.128.131.27",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "blueridgelink.top",
-          "fingerprint": "edge",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "shortId": "a8"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BU",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.128.131.26",
-            "port": 443,
-            "users": [
-              {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -3072,16 +2552,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел BV",
+      "tag": "⚪ HEX | БС | Узел BG",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "45.128.131.26",
+            "address": "45.128.131.27",
             "port": 443,
             "users": [
               {
-                "id": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f",
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -3111,213 +2591,46 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел BW",
+      "tag": "⚪ HEX | БС | Узел BH",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "72.56.237.246",
-            "port": 18443,
+            "address": "45.128.131.27",
+            "port": 443,
             "users": [
               {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
+                "id": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BX",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 18443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BY",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 18443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BZ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 18443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CA",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 18443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CB",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.243.97",
-            "port": 9881,
-            "users": [
-              {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "blueridgelink.top",
+          "fingerprint": "safari",
+          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "shortId": "a8"
         }
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел CC",
+      "tag": "⚪ HEX | БС | Узел BI",
       "protocol": "hysteria",
       "settings": {
         "version": 2,
@@ -3329,7 +2642,7 @@
         "security": "tls",
         "hysteriaSettings": {
           "version": 2,
-          "auth": "e8d7ce9e-2ecd-4962-b896-c5a771c6c01f"
+          "auth": "46003b17-f0cd-4c8b-a1de-3e8da52c3f5b"
         },
         "tlsSettings": {
           "serverName": "rivernova.top",
@@ -3340,204 +2653,6 @@
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CD",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19473,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CE",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CF",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19455,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CG",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19471,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "videostream.dotameridian.com"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CH",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 19474,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdnapi.dotameridian.com"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел CI",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.237.246",
-            "port": 18443,
-            "users": [
-              {
-                "id": "593f500a-2709-4772-96e7-e51da8d31899",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "32d105ea89c0",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.dotameridian.com"
         }
       }
     },
