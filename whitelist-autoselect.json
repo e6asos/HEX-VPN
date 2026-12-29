@@ -3,13 +3,13 @@
     "name": "⚪ HEX | АВТО БС",
     "generator": "HEX VPN • upstream Igareck",
     "notes": [
-      "60 proxies (60 VLESS + 0 Hysteria + 0 Trojan)",
+      "89 proxies (89 VLESS + 0 Hysteria + 0 Trojan)",
       "Happ GLOBAL auto-select • leastPing • low-delay fragmentation • 1-minute health probes",
       "Source: igareck/vpn-configs-for-russia • mobile CIDR white-list feed"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-28 21:31 Moscow"
+    "source_datetime": "2026-12-29 05:41 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -69,7 +69,8 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$"
+          "regexp:^[^.]+$",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -125,7 +126,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -145,7 +147,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -165,7 +168,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -185,7 +189,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -205,7 +210,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -225,7 +231,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -245,7 +252,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -265,7 +273,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -285,7 +294,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -305,7 +315,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -325,7 +336,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -345,7 +357,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:vr.nehtar.ru"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -427,11 +440,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.190.249",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2633-11f1-b302-02425d7c019b",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -445,31 +458,15 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-100.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-100.uiu.fyi",
-          "fingerprint": "edge",
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "ios",
           "alpn": [
-            "h2",
-            "h3"
+            "h2"
           ]
         }
       }
@@ -480,11 +477,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.190.249",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2633-11f1-b302-02425d7c019b",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -498,32 +495,14 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-100.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-100.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -533,50 +512,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.190.249",
-            "port": 443,
+            "address": "195.133.61.26",
+            "port": 8447,
             "users": [
               {
-                "id": "ac100003-2633-11f1-b302-02425d7c019b",
-                "encryption": "none"
+                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-100.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-100.uiu.fyi",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cooolbox.bg",
+          "fingerprint": "chrome",
+          "publicKey": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
+          "shortId": "44087498a48b1bce"
         }
       }
     },
@@ -586,50 +551,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.190.249",
-            "port": 443,
+            "address": "195.133.61.26",
+            "port": 8447,
             "users": [
               {
-                "id": "ac100003-2633-11f1-b302-02425d7c019b",
-                "encryption": "none"
+                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-100.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-100.uiu.fyi",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cooolbox.bg",
+          "fingerprint": "ios",
+          "publicKey": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
+          "shortId": "44087498a48b1bce"
         }
       }
     },
@@ -639,50 +590,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.190.249",
+            "address": "176.108.244.221",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2633-11f1-b302-02425d7c019b",
-                "encryption": "none"
+                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-100.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-100.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "thumbs.stream-book.com",
+          "fingerprint": "qq",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
       }
     },
@@ -692,50 +629,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.139.27.18",
+            "address": "176.108.244.221",
             "port": 443,
             "users": [
               {
-                "id": "57cfe687-171f-417d-bd2d-272f97335585",
-                "encryption": "none"
+                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-104.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-104.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "thumbs.stream-book.com",
+          "fingerprint": "safari",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
       }
     },
@@ -745,50 +668,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.139.27.18",
+            "address": "176.108.244.221",
             "port": 443,
             "users": [
               {
-                "id": "57cfe687-171f-417d-bd2d-272f97335585",
-                "encryption": "none"
+                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-104.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-104.uiu.fyi",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "thumbs.stream-book.com",
+          "fingerprint": "firefox",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
       }
     },
@@ -798,11 +707,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.139.27.18",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "57cfe687-171f-417d-bd2d-272f97335585",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -810,37 +719,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-104.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-104.uiu.fyi",
-          "fingerprint": "firefox",
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "chrome",
           "alpn": [
-            "h2",
-            "h3"
+            "h2"
           ]
         }
       }
@@ -851,11 +744,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.139.27.18",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "57cfe687-171f-417d-bd2d-272f97335585",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -863,37 +756,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-104.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-104.uiu.fyi",
-          "fingerprint": "ios",
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "edge",
           "alpn": [
-            "h2",
-            "h3"
+            "h2"
           ]
         }
       }
@@ -904,11 +781,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.139.27.18",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "57cfe687-171f-417d-bd2d-272f97335585",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -916,38 +793,19 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-104.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-104.uiu.fyi",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "edge"
         }
       }
     },
@@ -957,11 +815,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -969,38 +827,19 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
-          "fingerprint": "android",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1010,11 +849,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -1022,38 +861,19 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "qq"
         }
       }
     },
@@ -1063,11 +883,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 457,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
                 "encryption": "none"
               }
             ]
@@ -1075,37 +895,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
+          "serverName": "s12.24buratino.ru",
           "fingerprint": "firefox",
           "alpn": [
-            "h2",
-            "h3"
+            "h2"
           ]
         }
       }
@@ -1116,50 +920,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "176.108.246.15",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "chrome",
+          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "shortId": "ad0cb77acd87a7ca"
         }
       }
     },
@@ -1169,50 +959,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "176.108.246.15",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "edge",
+          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "shortId": "ad0cb77acd87a7ca"
         }
       }
     },
@@ -1222,33 +998,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "176.108.246.15",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
+                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "firefox",
+          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "shortId": "ad0cb77acd87a7ca"
         }
       }
     },
@@ -1258,33 +1037,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "176.108.246.15",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
+                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "android",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "ios",
+          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "shortId": "ad0cb77acd87a7ca"
         }
       }
     },
@@ -1294,33 +1076,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "176.108.246.15",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
+                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "chrome",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "qq",
+          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "shortId": "ad0cb77acd87a7ca"
         }
       }
     },
@@ -1330,11 +1115,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "176.108.246.15",
+            "port": 2443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "b7ce5ab4-979a-4914-a223-55ffb05db2f9",
                 "encryption": "none"
               }
             ]
@@ -1348,15 +1133,15 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "grpc-service",
           "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "firefox",
+          "publicKey": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
+          "shortId": "ab90218fde328913"
         }
       }
     },
@@ -1366,11 +1151,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.128.165.172",
-            "port": 443,
+            "address": "176.108.246.15",
+            "port": 2443,
             "users": [
               {
-                "id": "ac100002-80ae-11f1-9abc-0242773215cf",
+                "id": "b7ce5ab4-979a-4914-a223-55ffb05db2f9",
                 "encryption": "none"
               }
             ]
@@ -1378,38 +1163,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus00-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-service",
+          "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus00-02.uiu.fyi",
-          "fingerprint": "android",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru-cdn.cdn-ozon.icu",
+          "fingerprint": "ios",
+          "publicKey": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
+          "shortId": "ab90218fde328913"
         }
       }
     },
@@ -1419,50 +1187,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.128.165.172",
-            "port": 443,
+            "address": "195.133.61.26",
+            "port": 8445,
             "users": [
               {
-                "id": "ac100002-80ae-11f1-9abc-0242773215cf",
-                "encryption": "none"
+                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus00-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus00-02.uiu.fyi",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.bouyguestelecom.fr",
           "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "publicKey": "-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ",
+          "shortId": "e17cc0e119c309e5"
         }
       }
     },
@@ -1472,50 +1226,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.128.165.172",
-            "port": 443,
+            "address": "195.133.61.26",
+            "port": 8445,
             "users": [
               {
-                "id": "ac100002-80ae-11f1-9abc-0242773215cf",
-                "encryption": "none"
+                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus00-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus00-02.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.bouyguestelecom.fr",
+          "fingerprint": "ios",
+          "publicKey": "-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ",
+          "shortId": "e17cc0e119c309e5"
         }
       }
     },
@@ -1525,50 +1265,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.128.165.172",
+            "address": "176.108.241.210",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-80ae-11f1-9abc-0242773215cf",
-                "encryption": "none"
+                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus00-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus00-02.uiu.fyi",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "staging.stream-book.com",
+          "fingerprint": "chrome",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
       }
     },
@@ -1578,50 +1304,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.128.165.172",
+            "address": "176.108.241.210",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-80ae-11f1-9abc-0242773215cf",
-                "encryption": "none"
+                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus00-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus00-02.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "staging.stream-book.com",
+          "fingerprint": "firefox",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
       }
     },
@@ -1631,11 +1343,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.129.196.131",
+            "address": "82.202.139.78",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-cc92-11f1-9abc-0242016f9363",
+                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
                 "encryption": "none"
               }
             ]
@@ -1650,7 +1362,7 @@
         },
         "xhttpSettings": {
           "path": "/api/v2/",
-          "host": "cdn-mow-105.uiu.fyi",
+          "host": "bonus20-03.uiu.fyi",
           "mode": "auto",
           "extra": {
             "noGRPCHeader": false,
@@ -1669,8 +1381,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-105.uiu.fyi",
-          "fingerprint": "android",
+          "serverName": "bonus20-03.uiu.fyi",
+          "fingerprint": "chrome",
           "alpn": [
             "h2",
             "h3"
@@ -1684,11 +1396,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.129.196.131",
+            "address": "82.202.139.78",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-cc92-11f1-9abc-0242016f9363",
+                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
                 "encryption": "none"
               }
             ]
@@ -1703,7 +1415,7 @@
         },
         "xhttpSettings": {
           "path": "/api/v2/",
-          "host": "cdn-mow-105.uiu.fyi",
+          "host": "bonus20-03.uiu.fyi",
           "mode": "auto",
           "extra": {
             "noGRPCHeader": false,
@@ -1722,8 +1434,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-105.uiu.fyi",
-          "fingerprint": "chrome",
+          "serverName": "bonus20-03.uiu.fyi",
+          "fingerprint": "firefox",
           "alpn": [
             "h2",
             "h3"
@@ -1737,11 +1449,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.129.196.131",
+            "address": "82.202.139.78",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-cc92-11f1-9abc-0242016f9363",
+                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
                 "encryption": "none"
               }
             ]
@@ -1756,7 +1468,7 @@
         },
         "xhttpSettings": {
           "path": "/api/v2/",
-          "host": "cdn-mow-105.uiu.fyi",
+          "host": "bonus20-03.uiu.fyi",
           "mode": "auto",
           "extra": {
             "noGRPCHeader": false,
@@ -1775,8 +1487,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-105.uiu.fyi",
-          "fingerprint": "firefox",
+          "serverName": "bonus20-03.uiu.fyi",
+          "fingerprint": "ios",
           "alpn": [
             "h2",
             "h3"
@@ -1790,11 +1502,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.129.196.131",
+            "address": "82.202.139.78",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-cc92-11f1-9abc-0242016f9363",
+                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
                 "encryption": "none"
               }
             ]
@@ -1809,7 +1521,7 @@
         },
         "xhttpSettings": {
           "path": "/api/v2/",
-          "host": "cdn-mow-105.uiu.fyi",
+          "host": "bonus20-03.uiu.fyi",
           "mode": "auto",
           "extra": {
             "noGRPCHeader": false,
@@ -1828,8 +1540,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-105.uiu.fyi",
-          "fingerprint": "ios",
+          "serverName": "bonus20-03.uiu.fyi",
+          "fingerprint": "safari",
           "alpn": [
             "h2",
             "h3"
@@ -1843,11 +1555,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.129.196.131",
+            "address": "82.97.207.242",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-cc92-11f1-9abc-0242016f9363",
+                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
                 "encryption": "none"
               }
             ]
@@ -1862,7 +1574,7 @@
         },
         "xhttpSettings": {
           "path": "/api/v2/",
-          "host": "cdn-mow-105.uiu.fyi",
+          "host": "cdn-nsk-02.uiu.fyi",
           "mode": "auto",
           "extra": {
             "noGRPCHeader": false,
@@ -1881,8 +1593,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn-mow-105.uiu.fyi",
-          "fingerprint": "qq",
+          "serverName": "cdn-nsk-02.uiu.fyi",
+          "fingerprint": "chrome",
           "alpn": [
             "h2",
             "h3"
@@ -1896,11 +1608,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
+            "address": "82.97.207.242",
             "port": 443,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
                 "encryption": "none"
               }
             ]
@@ -1914,17 +1626,32 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
+          "path": "/api/v2/",
+          "host": "cdn-nsk-02.uiu.fyi",
           "mode": "auto",
           "extra": {
-            "mode": "auto"
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "ios"
+          "serverName": "cdn-nsk-02.uiu.fyi",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
         }
       }
     },
@@ -1934,11 +1661,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
+            "address": "82.97.207.242",
             "port": 443,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
                 "encryption": "none"
               }
             ]
@@ -1952,22 +1679,696 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
+          "path": "/api/v2/",
+          "host": "cdn-nsk-02.uiu.fyi",
           "mode": "auto",
           "extra": {
-            "mode": "auto"
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "qq"
+          "serverName": "cdn-nsk-02.uiu.fyi",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
         }
       }
     },
     {
       "tag": "⚪ HEX | БС | Узел AF",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "82.97.207.242",
+            "port": 443,
+            "users": [
+              {
+                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v2/",
+          "host": "cdn-nsk-02.uiu.fyi",
+          "mode": "auto",
+          "extra": {
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn-nsk-02.uiu.fyi",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AG",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "chrome",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AH",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AI",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AJ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "ios",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AK",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AL",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "safari",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AM",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "firefox",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AN",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "safari",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AO",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "85.249.128.34",
+            "port": 443,
+            "users": [
+              {
+                "id": "3049b857-6869-401a-9e02-9b2b8e4562ff",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "xd2.nimbus.by",
+          "fingerprint": "chrome",
+          "publicKey": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
+          "shortId": "607d81a7ac93f3d9"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AP",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "85.249.128.34",
+            "port": 443,
+            "users": [
+              {
+                "id": "3049b857-6869-401a-9e02-9b2b8e4562ff",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "xd2.nimbus.by",
+          "fingerprint": "firefox",
+          "publicKey": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
+          "shortId": "607d81a7ac93f3d9"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AQ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "android",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AR",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AS",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AT",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AU",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "qq",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AV",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.12.19.163",
+            "port": 8443,
+            "users": [
+              {
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "safari",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел AW",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2009,7 +2410,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AG",
+      "tag": "⚪ HEX | БС | Узел AX",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2051,7 +2452,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AH",
+      "tag": "⚪ HEX | БС | Узел AY",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2093,7 +2494,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AI",
+      "tag": "⚪ HEX | БС | Узел AZ",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2135,7 +2536,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AJ",
+      "tag": "⚪ HEX | БС | Узел BA",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2177,45 +2578,7 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AK",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AL",
+      "tag": "⚪ HEX | БС | Узел BB",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2253,7 +2616,45 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AM",
+      "tag": "⚪ HEX | БС | Узел BC",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "138.16.203.130",
+            "port": 443,
+            "users": [
+              {
+                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/transport/xhttp",
+          "host": "138-16-203-130.sslip.io",
+          "mode": "auto",
+          "extra": {
+            "mode": "auto"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "138-16-203-130.sslip.io",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BD",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2291,842 +2692,16 @@
       }
     },
     {
-      "tag": "⚪ HEX | БС | Узел AN",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "android",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AO",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AP",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AQ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AR",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AS",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.72.146.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100003-3213-11f1-b302-02424ff16d13",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-spb-102.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-spb-102.uiu.fyi",
-          "fingerprint": "android",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AT",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.72.146.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100003-3213-11f1-b302-02424ff16d13",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-spb-102.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-spb-102.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AU",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.72.146.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100003-3213-11f1-b302-02424ff16d13",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-spb-102.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-spb-102.uiu.fyi",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AV",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.72.146.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100003-3213-11f1-b302-02424ff16d13",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-spb-102.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-spb-102.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AW",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.72.146.230",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100003-3213-11f1-b302-02424ff16d13",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-spb-102.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-spb-102.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AX",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.185.71.200",
-            "port": 443,
-            "users": [
-              {
-                "id": "69ecd7d1-debc-11f1-96fe-c67654e304d3",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-151.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-151.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AY",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.185.71.200",
-            "port": 443,
-            "users": [
-              {
-                "id": "69ecd7d1-debc-11f1-96fe-c67654e304d3",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-151.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-151.uiu.fyi",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел AZ",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.185.71.200",
-            "port": 443,
-            "users": [
-              {
-                "id": "69ecd7d1-debc-11f1-96fe-c67654e304d3",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-151.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-151.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BA",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.185.71.200",
-            "port": 443,
-            "users": [
-              {
-                "id": "69ecd7d1-debc-11f1-96fe-c67654e304d3",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-151.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-151.uiu.fyi",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BB",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.185.71.200",
-            "port": 443,
-            "users": [
-              {
-                "id": "69ecd7d1-debc-11f1-96fe-c67654e304d3",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-mow-151.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-mow-151.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BC",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "212.233.79.110",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-eb6f-11f0-8d36-024282b8b21c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "play-msk2-80-cdp4.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "play-msk2-80-cdp4.uiu.fyi",
-          "fingerprint": "android",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BD",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "212.233.79.110",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-eb6f-11f0-8d36-024282b8b21c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "play-msk2-80-cdp4.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "play-msk2-80-cdp4.uiu.fyi",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
       "tag": "⚪ HEX | БС | Узел BE",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "212.233.79.110",
+            "address": "138.16.203.130",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-eb6f-11f0-8d36-024282b8b21c",
+                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
                 "encryption": "none"
               }
             ]
@@ -3140,32 +2715,17 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "play-msk2-80-cdp4.uiu.fyi",
+          "path": "/transport/xhttp",
+          "host": "138-16-203-130.sslip.io",
           "mode": "auto",
           "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+            "mode": "auto"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "play-msk2-80-cdp4.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "138-16-203-130.sslip.io",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -3175,11 +2735,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "212.233.79.110",
+            "address": "138.16.203.130",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-eb6f-11f0-8d36-024282b8b21c",
+                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
                 "encryption": "none"
               }
             ]
@@ -3193,32 +2753,17 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "play-msk2-80-cdp4.uiu.fyi",
+          "path": "/transport/xhttp",
+          "host": "138-16-203-130.sslip.io",
           "mode": "auto",
           "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+            "mode": "auto"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "play-msk2-80-cdp4.uiu.fyi",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "138-16-203-130.sslip.io",
+          "fingerprint": "qq"
         }
       }
     },
@@ -3228,64 +2773,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "212.233.79.110",
-            "port": 443,
+            "address": "72.56.247.88",
+            "port": 459,
             "users": [
               {
-                "id": "ac100002-eb6f-11f0-8d36-024282b8b21c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "play-msk2-80-cdp4.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "play-msk2-80-cdp4.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ HEX | БС | Узел BH",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.243.97",
-            "port": 9881,
-            "users": [
-              {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
                 "encryption": "none"
               }
             ]
@@ -3299,16 +2791,1206 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "buratino",
           "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BH",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "72.56.247.88",
+            "port": 459,
+            "users": [
+              {
+                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s12.24buratino.ru",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BI",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "37.128.165.227",
+            "port": 443,
+            "users": [
+              {
+                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v2/",
+          "host": "bonus30-04.uiu.fyi",
+          "mode": "auto",
+          "extra": {
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "bonus30-04.uiu.fyi",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BJ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "37.128.165.227",
+            "port": 443,
+            "users": [
+              {
+                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v2/",
+          "host": "bonus30-04.uiu.fyi",
+          "mode": "auto",
+          "extra": {
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "bonus30-04.uiu.fyi",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BK",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "37.128.165.227",
+            "port": 443,
+            "users": [
+              {
+                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v2/",
+          "host": "bonus30-04.uiu.fyi",
+          "mode": "auto",
+          "extra": {
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "bonus30-04.uiu.fyi",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BL",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "37.128.165.227",
+            "port": 443,
+            "users": [
+              {
+                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v2/",
+          "host": "bonus30-04.uiu.fyi",
+          "mode": "auto",
+          "extra": {
+            "noGRPCHeader": false,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30,
+            "scStreamUpServerSecs": "20-80",
+            "xPaddingBytes": "100-1000",
+            "xmux": {
+              "cMaxReuseTimes": 0,
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "600-900",
+              "hMaxReusableSecs": "1800-3000",
+              "maxConnections": 1
+            }
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "bonus30-04.uiu.fyi",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2",
+            "h3"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BM",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BN",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BO",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BP",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BQ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BR",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BS",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BT",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BU",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BV",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BW",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BX",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BY",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "89.208.209.220",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "firefox",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "serverName": "video-cache.stream-book.com",
+          "fingerprint": "chrome",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
         }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел BZ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "89.208.209.220",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video-cache.stream-book.com",
+          "fingerprint": "firefox",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CA",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "89.208.209.220",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video-cache.stream-book.com",
+          "fingerprint": "safari",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CB",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CC",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "160.5.211.229",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.quietharbor.party",
+          "fingerprint": "chrome",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CD",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "160.5.211.229",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.quietharbor.party",
+          "fingerprint": "safari",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CE",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "160.5.211.229",
+            "port": 443,
+            "users": [
+              {
+                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.quietharbor.party",
+          "fingerprint": "firefox",
+          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "shortId": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CF",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "vr.nehtar.ru",
+            "port": 443,
+            "users": [
+              {
+                "id": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "vr.nehtar.ru",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CG",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "vr.nehtar.ru",
+            "port": 443,
+            "users": [
+              {
+                "id": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "vr.nehtar.ru",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CH",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "72.56.247.88",
+            "port": 457,
+            "users": [
+              {
+                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s12.24buratino.ru"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CI",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "138.16.203.130",
+            "port": 443,
+            "users": [
+              {
+                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/transport/xhttp",
+          "host": "138-16-203-130.sslip.io",
+          "mode": "auto",
+          "extra": {
+            "mode": "auto"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "138-16-203-130.sslip.io"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CJ",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "72.56.247.88",
+            "port": 459,
+            "users": [
+              {
+                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s12.24buratino.ru"
+        }
+      }
+    },
+    {
+      "tag": "⚪ HEX | БС | Узел CK",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "66.90.90.165",
+            "port": 443,
+            "users": [
+              {
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk"
+        }
+      }
+    },
+    {
+      "tag": "fragment",
+      "protocol": "freedom",
+      "settings": {
+        "fragment": {
+          "packets": "1-3",
+          "length": "50-100",
+          "interval": "1-3",
+          "maxSplit": "10"
+        },
+        "noises": [
+          {
+            "type": "rand",
+            "packet": "50-150",
+            "delay": "10-50"
+          }
+        ]
       }
     },
     {
